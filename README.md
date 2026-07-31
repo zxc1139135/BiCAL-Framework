@@ -16,10 +16,10 @@ The released SRL archive requires an older dependency stack than the target-mode
 ## Download models and datasets
 
 ```bash
-PYTHONPATH=src python scripts/fetch_resources.py \
+python scripts/fetch_resources.py \
   --manifest configs/resources.yaml --output artifacts --dry-run
 
-PYTHONPATH=src python scripts/fetch_resources.py \
+python scripts/fetch_resources.py \
   --manifest configs/resources.yaml --output artifacts \
   --name wikimia_128 --name neighborhood_roberta_large \
   --name allennlp_srl_archive
@@ -29,7 +29,7 @@ MIMIR and the Llama 3 checkpoints are gated. Accept the provider terms first, th
 
 ```bash
 export HF_TOKEN=<APPROVED_TOKEN>
-PYTHONPATH=src python scripts/fetch_resources.py \
+python scripts/fetch_resources.py \
   --manifest configs/resources.yaml --output artifacts \
   --name mimir_wikipedia --name llama3_8b
 ```
