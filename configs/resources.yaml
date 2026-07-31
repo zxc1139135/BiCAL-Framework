@@ -1,0 +1,62 @@
+models:
+  pythia_160m:
+    repo_id: EleutherAI/pythia-160m
+  pythia_1_4b:
+    repo_id: EleutherAI/pythia-1.4b
+  pythia_2_8b:
+    repo_id: EleutherAI/pythia-2.8b
+  pythia_6_9b:
+    repo_id: EleutherAI/pythia-6.9b
+  pythia_12b:
+    repo_id: EleutherAI/pythia-12b
+  gpt_neox_20b:
+    repo_id: EleutherAI/gpt-neox-20b
+  opt_6_7b:
+    repo_id: facebook/opt-6.7b
+  llama3_8b:
+    repo_id: meta-llama/Meta-Llama-3-8B
+    access: gated
+  llama3_70b:
+    repo_id: meta-llama/Meta-Llama-3-70B
+    access: gated
+  neighborhood_roberta_large:
+    repo_id: FacebookAI/roberta-large
+    notes: Masked-language-model neighborhood generator.
+datasets:
+  wikimia_128:
+    repo_id: swj0419/WikiMIA
+    split: WikiMIA_length128
+    mode: load_dataset
+  mimir_wikipedia:
+    repo_id: iamgroot42/mimir
+    config: wikipedia_(en)
+    split: ngram_7_0.2
+    mode: load_dataset
+    access: gated
+  mimir_github:
+    repo_id: iamgroot42/mimir
+    config: github
+    split: ngram_7_0.2
+    mode: load_dataset
+    access: gated
+  mimir_pubmed:
+    repo_id: iamgroot42/mimir
+    config: pubmed_central
+    split: ngram_7_0.2
+    mode: load_dataset
+    access: gated
+  mimir_arxiv:
+    repo_id: iamgroot42/mimir
+    config: arxiv
+    split: ngram_7_0.2
+    mode: load_dataset
+    access: gated
+  bookmia:
+    repo_id: swj0419/BookMIA
+    split: train
+    mode: load_dataset
+files:
+  allennlp_srl_archive:
+    url: https://storage.googleapis.com/allennlp-public-models/structured-prediction-srl-bert.2020.12.15.tar.gz
+    filename: structured-prediction-srl-bert.2020.12.15.tar.gz
+    notes: BERT-large SRL model trained on CoNLL-2012.

@@ -1,0 +1,27 @@
+seed: 2026
+control:
+  srl_model: bert-large-srl-conll2012
+  frequency_per_million: [500, 5000]
+  rouge_n: 2
+  rouge_threshold: 0.30
+  loss_tolerance: 0.20
+  max_attempts: 20
+attack:
+  neighborhood_model: roberta-large
+  neighborhood_count: 25
+  proposition_limit: 5
+  yes_threshold: -0.6931471805599453
+  fusion_alpha: 0.60
+  max_tokens: 128
+experiments:
+  datasets:
+    wikimia: original_non_paraphrased_128_token_split
+    mimir: [wikipedia_en, github, pmc, arxiv]
+    bookmia: cross_domain_ablation
+  models:
+    pythia: [160m, 1.4b, 2.8b, 6.9b, 12b]
+    gpt_neox: [20b]
+    opt: [6.7b]
+    llama_3: [8b, 70b]
+  metrics: [auc, tpr_at_1pct_fpr, tpr_at_0_1pct_fpr]
+  hardware: a100_80gb

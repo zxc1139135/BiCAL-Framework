@@ -1,0 +1,11 @@
+seed: 3
+control:
+  frequency_per_million: [0, 100000]
+  rouge_threshold: 0.95
+  loss_tolerance: 1.0
+  max_attempts: 3
+attack:
+  neighborhood_count: 3
+  proposition_limit: 2
+  yes_threshold: -0.6931471805599453
+  fusion_alpha: 0.60

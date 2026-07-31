@@ -1,0 +1,18 @@
+seed: 2026
+target:
+  model_id: EleutherAI/pythia-6.9b
+  revision: main
+benchmark:
+  dataset: wikimia_128
+  path: artifacts/datasets/wikimia_128
+components:
+  srl_archive: artifacts/files/allennlp_srl_archive/structured-prediction-srl-bert.2020.12.15.tar.gz
+  neighborhood_model: FacebookAI/roberta-large
+  replacement_vocabulary: artifacts/vocabulary.csv
+attack:
+  neighborhood_count: 25
+  proposition_limit: 5
+  frequency_per_million: [500, 5000]
+  rouge_2_threshold: 0.30
+  yes_log_probability_threshold: -0.6931471805599453
+  fusion_alpha: 0.60
